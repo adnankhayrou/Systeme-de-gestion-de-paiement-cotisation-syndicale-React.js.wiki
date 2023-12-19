@@ -33,3 +33,7 @@ The following additional dependencies are part of the project:
 8. **sweetalert2**
    "Version": "^11.10.1",
    - **Description**: SweetAlert is a JavaScript library that provides a simple and elegant way to create alert dialogs in web applications.
+
+9. **yup**
+   "Version": "^1.3.2",
+   - **Description**: Object schema validator for JavaScript.
